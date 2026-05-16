@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "782831376481",
+    "project_id": "aplicacao-movel-finplan",
+    "storage_bucket": "aplicacao-movel-finplan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:782831376481:android:80a0c50a43a7e41f137220",
+        "android_client_info": {
+          "package_name": "com.example.finplan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBt8-zRVxzXiumDyapnIYrhxqlDqHlHwEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

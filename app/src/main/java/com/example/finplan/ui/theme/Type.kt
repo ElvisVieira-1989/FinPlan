@@ -87,8 +87,8 @@ val Typography = Typography(
     bodySmall = TextStyle(
         fontFamily = FontFamily.SansSerif,
         fontWeight = FontWeight.Normal,
-        fontSize = 12.sp,
-        lineHeight = 16.sp,
+        fontSize = 14.sp, // Aumentado de 12sp para 14sp para melhor legibilidade
+        lineHeight = 20.sp,
         letterSpacing = 0.4.sp
     ),
     labelLarge = TextStyle(
@@ -108,7 +108,7 @@ val Typography = Typography(
     labelSmall = TextStyle(
         fontFamily = FontFamily.SansSerif,
         fontWeight = FontWeight.Medium,
-        fontSize = 11.sp,
+        fontSize = 12.sp, // Aumentado de 11sp para 12sp (mínimo recomendado)
         lineHeight = 16.sp,
         letterSpacing = 0.5.sp
     )

@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.example.finplan" />
+                  <option name="mobileSdkAppId" value="1:782831376481:android:80a0c50a43a7e41f137220" />
+                  <option name="projectId" value="aplicacao-movel-finplan" />
+                  <option name="projectNumber" value="782831376481" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />

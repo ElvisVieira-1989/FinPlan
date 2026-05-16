@@ -56,8 +56,8 @@ private val DarkColorScheme = darkColorScheme(
 @Composable
 fun FinPlanTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
+    // Desativado por padrão para garantir que a identidade visual "Fintech Moderno" seja aplicada
+    dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
     val colorScheme = when {
